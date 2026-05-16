@@ -1,0 +1,122 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    list-style: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* 1. Navbar - Menggunakan Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky; /* Bonus: Fixed top */
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-links {
+    display: flex;
+    list-style: none;
+}
+
+.navbar-links li {
+    margin-left: 20px;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #27ae60; /* Hijau */
+    font-weight: 600;
+}
+
+/* 2. Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(46, 204, 113, 0.1), rgba(39, 174, 96, 0.2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.profile-img {
+    border-radius: 50%;
+    border: 5px solid #2ecc71;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #27ae60;
+    color: #fff;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: 0,3s;
+}
+
+/* 3. Projects - Menggunakan Grid */
+.project {
+    padding: 80px 10%;
+    background: #f9f9f9;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: #2ecc71;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.skills {
+    display: flex;
+    gap: 1em;
+}
+
+.about {
+    padding: 4em 10em;
+}
+
+/* Media Query untuk Mobile */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .navbar-links {
+        margin-top: 10px;
+    }
+}
+
+/* Footer styling: beri jarak ke atas supaya footer "turun" dari konten sebelumnya */
+.footer {
+    padding: 40px 10%;
+    background: #ffffff;
+    margin-top: 60px; /* ubah nilai ini untuk mengatur seberapa jauh footer turun */
+    text-align: center;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
